@@ -1,0 +1,1 @@
+All operations are performed within the /functions directory.
